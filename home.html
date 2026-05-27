@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+        <link href='https://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>
+        <link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet' type='text/css'>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="style.css">
+
+<script src="https://kit.fontawesome.com/6ac3910c4e.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<title>Investigator's Desk</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="logo">
+            <a class="navbar-brand" href="home.html">
+                <h3>Investigator's Desk</h3>
+                <p>3D interaction</p>
+            </a>
+        </div>
+
+        <!-- Makes collapsed menu into a button -->
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu, is what makes it collapse when small -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto pe-5">
+                <li class="nav-item">
+                    <a class="nav-link active" href="home.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html" data-toggle="popover" data-trigger="hover" data-placement="bottom" title="About Web 3D Applications">About</a>
+                </li>
+                <!--Models dropdown-->
+                <li class="nav-item dropdown d-flex align-items-center">
+                    <a class="nav-link" href="models.html">Models</a>
+                    <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbardrop" role="button" data-bs-toggle="dropdown"></a>
+                
+                    <!-- Dropdown menu -->
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="recorder.html">Audio Recorder</a></li>
+                        <li><a class="dropdown-item" href="radio.html">Radio</a></li>
+                        <li><a class="dropdown-item" href="polaroid.html">Polaroid</a></li>
+                        <li><a class="dropdown-item" href="desk.html">Investigator's Desk</a></li>
+                    </ul>
+                </li>
+                <!-- Figure out what to put for this modal -->
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- "Hero" design thing -->
+
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="assets/images/desk_image.png" class="d-block w-100 hero-img">
+            </div>
+            <div class="carousel-item">
+                <img src="assets/images/desk_image2.png" class="d-block w-100 hero-img">
+            </div>
+            <div class="carousel-item">
+                <img src="assets/images/desk_image3.png" class="d-block w-100 hero-img">
+            </div>
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content text-center text-white">
+            <h1>Investigation Desk</h1>
+            <p>Explore an interactive investigation desk through 3D evidence objects, animation controls, lighting tools, and detective story inspired design.</p>
+        </div>
+
+    </div>
+
+    <div class="container mt-5">
+
+        <hr class="featurette-divider">
+    
+        <div class="row featurette align-items-center">
+            <div class="col-md-7">
+                <h2 class="featurette-heading">Interactive 3D Models</h2>
+                <p class="lead">
+                    This site is a 3D web application built around a fictional investigator's desk. The models can be inspected and interacted with through rotation, wireframe viewing, animation controls, and lighting tools.
+                </p>
+                <a href="about.html" class="btn btn-primary">Read more</a>
+            </div>
+            <div class="col-md-5">
+                <img src="assets/images/production.png" class="img-fluid mx-auto">
+            </div>
+        </div>
+    
+        <hr class="featurette-divider">
+    
+        <div class="row featurette align-items-center">
+            <div class="col-md-7 order-md-2">
+                <h2 class="featurette-heading">Explore 3D Models</h2>
+                <p class="lead">
+                    Browse four 3D models: an audio recorder, an old radio, a polaroid camera, and a complete investigator's desk. The individual models focus on close-up object interaction, while the full desk scene shows how the evidence fits together
+                </p>
+                <a href="models.html" class="btn btn-primary">View Models</a>
+            </div>
+            <div class="col-md-5 order-md-1">
+                <img src="assets/images/recorder_image.png" class="img-fluid mx-auto">
+            </div>
+        </div>
+
+        <hr class="featurette-divider">
+
+    </div>
+
+
+    <!-- Footer -->
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container-fluid">
+            <div class="navbar-text float-left copyright">
+                <p><span class="align-baseline"></span>&copy 2026 3D Web Applications</p>
+            </div>
+            <div class="navbar-text float-right social">
+                <a href="#"><i class="fab fa-facebook-square fa-2x"></i></a>
+                <a href="#"><i class="fab fa-twitter fa-2x"></i></a>
+                <a href="#"><i class="fab fa-google-plus fa-2x"></i></a>
+                <a href="#"><i class="fab fa-github-square fa-2x"></i></a>
+            </div> 
+        </div>
+    </nav>
+
+    <!-- Contact Modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark text-white">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="contactModalLabel">Project Information</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p>
+                        'Investigator's Desk' is a 3D web application created for the 3D Web Applications coursework.
+                    </p>
+                    <p>
+                        The project presents an investigator’s desk containing interactive 3D evidence objects, including an audio recorder, old radio, polaroid camera, and full desk scene.
+                    </p>
+                    <p>
+                        Created using HTML, CSS, Bootstrap, JavaScript, Three.js, and Blender.
+                    </p>
+                    <p>
+                        GitHub repository: <a href="#" target="_blank">Add GitHub link here</a>
+                    </p>
+                </div>
+
+                <div class="modal-footer">
+                    <a href="about.html" class="btn btn-primary">About Project</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const heroCarousel = document.querySelector('#heroCarousel');
+    
+        if (heroCarousel) {
+            new bootstrap.Carousel(heroCarousel, {
+                interval: 5000,
+                ride: 'carousel',
+                pause: false,
+                wrap: true
+            });
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+        <link href='https://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>
+        <link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet' type='text/css'>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style_button.css">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+
+<script src="https://kit.fontawesome.com/6ac3910c4e.js" crossorigin="anonymous"></script>
+<script src="js/bootstrap.js"></script>
+
+
+<title>Soda 3D Website</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="logo">
+            <a class="navbar-brand" href="home.html">
+                <h3>Investigator's Desk</h3>
+                <p>3D interaction</p>
+            </a>
+        </div>
+
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto pe-5">
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <!--Models dropdown-->
+                <li class="nav-item dropdown d-flex align-items-center">
+                    <a class="nav-link" href="models.html">Models</a>
+                    <a class="nav-link active dropdown-toggle dropdown-toggle-split" href="#" id="navbardrop" role="button" data-bs-toggle="dropdown"></a>
+                
+                    <!-- Dropdown menu -->
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="recorder.html">Audio Recorder</a></li>
+                        <li><a class="dropdown-item" href="radio.html">Radio</a></li>
+                        <li><a class="dropdown-item" href="polaroid.html">Polaroid</a></li>
+                        <li><a class="dropdown-item" href="desk.html">Investigator's Desk</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container-fluid main contents">
+        <div id="gui-container"></div>
+        <div class="row">
+            <div class="card-body">
+                <div class="d-flex align-items-center">
+                    <canvas id="threeContainer"></canvas>
+                </div>
+            
+                <button id="toggleWireframe">Toggle Wireframe</button>
+                <button id="rotate">Rotate</button>
+            
+                <div class="model-description">
+                    <h2>Object Description</h2>
+                    <p>
+                        Full desk scene showing how the individual evidence objects fit together within the wider environment. The scene is set up to look like a typical detective's desk, with a dark colour palette and warm paper tones.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="threeContainer"></div>
+
+    <script>
+        function updateContainerSize(){
+            var container = document.getElementById('threeContainer');
+            var width = window.innerWidth;
+            var height = window.innerHeight;
+
+            container.width = width;
+            container.height = height;
+        }
+
+        window.addEventListener('load', updateContainerSize);
+        window.addEventListener('resize', updateContainerSize);
+    </script>
+
+    <br>
+
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/three.js/106/three.min.js'></script>
+    <script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/2666677/OrbitControls.js'></script>
+    <script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/2666677/GLTFLoader.js'></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dat-gui/0.7.9/dat.gui.min.js"></script>
+    <script src="./desk_script.js"></script>
+    
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container-fluid">
+            <div class="navbar-text float-left copyright">
+                <p><span class="align-baseline"></span>&copy 2026 3D Web Applications</p>
+            </div>
+            <div class="navbar-text float-right social">
+                <a href="#"><i class="fab fa-facebook-square fa-2x"></i></a>
+                <a href="#"><i class="fab fa-twitter fa-2x"></i></a>
+                <a href="#"><i class="fab fa-google-plus fa-2x"></i></a>
+                <a href="#"><i class="fab fa-github-square fa-2x"></i></a>
+            </div> 
+        </div>
+    </nav>
+
+    <!-- Contact Modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark text-white">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="contactModalLabel">Project Information</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p>
+                        'Investigator's Desk' is a 3D web application created for the 3D Web Applications coursework.
+                    </p>
+                    <p>
+                        The project presents an investigator’s desk containing interactive 3D evidence objects, including an audio recorder, old radio, polaroid camera, and full desk scene.
+                    </p>
+                    <p>
+                        Created using HTML, CSS, Bootstrap, JavaScript, Three.js, and Blender.
+                    </p>
+                    <p>
+                        GitHub repository: <a href="#" target="_blank">Add GitHub link here</a>
+                    </p>
+                </div>
+
+                <div class="modal-footer">
+                    <a href="about.html" class="btn btn-primary">About Project</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    </body>
+
+</html>

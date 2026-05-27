@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+        <link href='https://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>
+        <link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet' type='text/css'>
+
+        <link rel="stylesheet" href="css/bootstrap.css">
+        <link rel="stylesheet" href="style.css">
+
+        <script src="https://kit.fontawesome.com/6ac3910c4e.js" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+        <title>Investigator's Desk</title>
+    </head>
+
+    <body>
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+            <div class="logo">
+                <a class="navbar-brand" href="home.html">
+                    <h3>Investigator's Desk</h3>
+                    <p>3D interaction</p>
+                </a>
+            </div>
+
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto pe-5">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown d-flex align-items-center">
+                        <a class="nav-link" href="models.html">Models</a>
+                        <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbardrop" role="button" data-bs-toggle="dropdown"></a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="recorder.html">Audio Recorder</a></li>
+                            <li><a class="dropdown-item" href="radio.html">Radio</a></li>
+                            <li><a class="dropdown-item" href="polaroid.html">Polaroid</a></li>
+                            <li><a class="dropdown-item" href="desk.html">Investigator's Desk</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <div class="container-fluid p-5 text-white text-center bg-primary">
+            <h1>About the Investigation</h1>
+            <p>Production, design, accessibility, and testing for the 3D web application.</p>
+        </div>
+
+        <!-- Project Overview / Design -->
+        <div class="container mt-5 bg-dark p-5 rounded text-white">
+            <h2 class="text-center mb-4">Project Overview & Design Concept</h2>
+            <div class="about-content">
+                <img src="assets/images/desk_image4.png" class="about-img" alt="Rendered image showing the 3D models">
+
+                <p>
+                    This site is an interactive 3D web application based around a fictional investigator's desk. The site presents a collection of evidence and investigation objects, including an audio recorder, an old radio, a polaroid camera, and a complete desk scene containing the objects together.
+                </p>
+
+                <p>
+                    The aim of the project was to move away from the original lab brand and create a more original themed 3D experience. Each model is meant to act as an interactable prop, thematically tied by the desk scene. This allows the website design, object choices, lighting, and interaction features to feel more consistent.
+                </p>
+
+                <p>
+                    The visual style is based on a typical detective aesthetic. I used a dark colour palette with warm paper tones, muted red accents, and simple high-contrast typography to create the feeling of an archived investigation folder. This was chosen because it fits the theme of old recording devices, photographs, and evidence objects.
+                </p>
+
+                <p>
+                    The website layout was designed to remain simple and readable. The home page introduces the concept, the models page acts as an evidence archive, and each model page allows the user to view and interact with a 3D object. A larger desk scene was also added to show how the individual evidence objects fit together within the wider environment.</p>
+            </div>
+        </div>
+
+        <!-- Implementation -->
+        <div class="container mt-5 p-5 rounded bg-light">
+            <h2 class="text-center mb-4">Implementation</h2>
+            <div class="about-content">
+                <img src="assets/images/production.png" class="about-img right" alt="Screenshot showing model and animation timeline within Blender">
+
+                <p>
+                    The application was built using HTML5, CSS3, JavaScript, Bootstrap, and Three.js. Bootstrap was used to help structure the responsive layout, navigation bar, model cards, and general page organisation. Custom CSS replaced the default Bootstrap appearance with a darker investigation theme.
+                </p>
+
+                <p>
+                    Three.js was used to load and display the .glb models in the browser. The models were developed and animated in Blender. Each model page contains a 3D canvas where the user can inspect the object. JavaScript is used to control the model viewer, including the camera, renderer, lighting, model loading, animation playback, wireframe mode, and rotation controls.
+                </p>
+
+                <p>The main interactive features include:</p>
+
+                <ul>
+                    <li>loading 3D models into the webpage using Three.js</li>
+                    <li>orbit controls for viewing the models</li>
+                    <li>buttons to rotate the model</li>
+                    <li>a wireframe toggle to inspect the model geometry</li>
+                    <li>JavaScript-triggered animations on the individual evidence models</li>
+                    <li>model switching where needed for alternate animated versions</li>
+                    <li>lighting controls through the interface</li>
+                    <li>a gallery and lightbox feature for viewing project images</li>
+                </ul>
+
+                <p>
+                    The website is structured across multiple pages, including home, a main model page, individual model pages, the full desk scene, and about. This makes the application easier to navigate and gives each model its own space.
+                </p>
+            </div>
+        </div>
+
+        <!-- Accessibility -->
+        <div class="container mt-5 p-5 rounded bg-dark text-white">
+            <h2 class="text-center mb-4">Accessibility</h2>
+            <div class="about-content">
+                <p>
+                    Accessibility was considered when designing and laying out the website. The site uses light text on dark backgrounds to make it easier to read. Buttons are clearly marked so users know what each one does, such as rotating the model switching to wireframe mode or starting an interaction.
+                </p>
+
+                <p>
+                    The website layout uses Bootstrap to work on different screen sizes. On screens the navigation menu folds up. The main pages are divided into sections so users can navigate the site easily.
+                </p>
+
+                <p>
+                    The use of text descriptions helps with accessibility by explaining what each 3D object is for, than just relying on pictures. Audio was considered as a feature but the main goal was to make sure the 3D models, navigation, buttons and written content all work properly.
+                </p>
+            </div>
+        </div>
+
+        <!-- Testing -->
+        <div class="container mt-5 bg-light p-5 rounded">
+            <h2 class="text-center mb-4">Testing</h2>
+            <p>
+                The website was tested during development to check that the main features worked across the site. Testing focused on model loading, navigation, buttons, animation playback, responsiveness, and visual readability. The table below summarises key testing issues and changes made.
+            </p>
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped">
+                    <thead>
+                        <tr>
+                            <th>Test</th>
+                            <th>Issue Found</th>
+                            <th>Change Made</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Model loading</td>
+                            <td>Some models didn't load correctly after page changes.</td>
+                            <td>Checked model paths and removed missing button references.</td>
+                        </tr>
+                        <tr>
+                            <td>Navigation</td>
+                            <td>The new desk page was not accessible from all areas of the site.</td>
+                            <td>Added the desk model to the Models dropdown and model archive page.</td>
+                        </tr>
+                        <tr>
+                            <td>Carousel testing</td>
+                            <td>The home page carousel only worked at one screen size.</td>
+                            <td>Troubleshot and updated the Bootstrap script setup and manually initialised the carousel.</td>
+                        </tr>
+                        <tr>
+                            <td>Interaction testing</td>
+                            <td>The desk model had buttons for animation even though it was not animated.</td>
+                            <td>Simplified the desk page to use only relevant controls.</td>
+                        </tr>
+                        <tr>
+                            <td>Responsive testing</td>
+                            <td>Some layout elements needed to remain readable on smaller screens.</td>
+                            <td>Adjusted styling and used Bootstrap's responsive grid.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <br>
+
+        <!-- Contact Modal -->
+        <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content bg-dark text-white">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="contactModalLabel">Project Information</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <p>
+                            'Investigator's Desk' is a 3D web application created for the 3D Web Applications coursework.
+                        </p>
+                        <p>
+                            The project presents an investigator’s desk containing interactive 3D evidence objects, including an audio recorder, old radio, polaroid camera, and full desk scene.
+                        </p>
+                        <p>
+                            Created using HTML, CSS, Bootstrap, JavaScript, Three.js, and Blender.
+                        </p>
+                        <p>
+                            GitHub repository: <a href="#" target="_blank">Add GitHub link here</a>
+                        </p>
+                    </div>
+
+                    <div class="modal-footer">
+                        <a href="about.html" class="btn btn-primary">About Project</a>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+            <div class="container-fluid">
+                <div class="navbar-text float-left copyright">
+                    <p><span class="align-baseline"></span>&copy; 2026 3D Web Applications</p>
+                </div>
+                <div class="navbar-text float-right social">
+                    <a href="#"><i class="fab fa-facebook-square fa-2x"></i></a>
+                    <a href="#"><i class="fab fa-twitter fa-2x"></i></a>
+                    <a href="#"><i class="fab fa-google-plus fa-2x"></i></a>
+                    <a href="#"><i class="fab fa-github-square fa-2x"></i></a>
+                </div>
+            </div>
+        </nav>
+    </body>
+</html>

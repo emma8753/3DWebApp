@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+        <link href='https://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>
+        <link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet' type='text/css'>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="style.css">
+
+<script src="https://kit.fontawesome.com/6ac3910c4e.js" crossorigin="anonymous"></script>
+<script src="js/bootstrap.js"></script>
+
+<script src="gallery.js" defer></script>
+
+
+<title>Investigator's Desk</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="logo">
+            <a class="navbar-brand" href="home.html">
+                <h3>Investigator's Desk</h3>
+                <p>3D interaction</p>
+            </a>
+        </div>
+
+        <!-- Makes collapsed menu into a button -->
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu, is what makes it collapse when small -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto pe-5">
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <!--Models dropdown-->
+                <li class="nav-item dropdown d-flex align-items-center">
+                    <a class="nav-link active" href="models.html">Models</a>
+                    <a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbardrop" role="button" data-bs-toggle="dropdown"></a>
+                
+                    <!-- Dropdown menu -->
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="recorder.html">Audio Recorder</a></li>
+                        <li><a class="dropdown-item" href="radio.html">Radio</a></li>
+                        <li><a class="dropdown-item" href="polaroid.html">Polaroid</a></li>
+                        <li><a class="dropdown-item" href="desk.html">Investigator's Desk</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container-fluid p-5 text-white text-center bg-primary">
+        <h1>View 3D Models</h1>
+        <p>Explore interactive models</p>
+    </div>
+
+    <!-- Cards can go here -->
+
+    <br>
+
+    <div class="container mt-5">
+        <div class="row text-center">
+            <div class="col-lg-4">
+                <img src="assets/images/recorder_image.png"
+                class="rounded-circle mb-3"
+                width="200" height="200">
+                <h2 class="model-card-title">Audio Recorder</h2>
+                <p>A compact evidence recorder with simple interactive controls and animation.</p>
+                <p><a class="btn btn-secondary" href="recorder.html">View model</a></p>
+            </div>
+        
+            <div class="col-lg-4">
+                <img src="assets/images/radio_image.png"
+                class="rounded-circle mb-3"
+                width="200" height="200">
+                <h2 class="model-card-title">Old Radio</h2>
+                <p>A vintage radio model used to support the analogue investigation desk theme.</p>
+                <p><a class="btn btn-secondary" href="radio.html">View model</a></p>
+            </div>
+        
+            <div class="col-lg-4">
+                <img src="assets/images/polaroid_image.png"
+                class="rounded-circle mb-3"
+                width="200" height="200">
+                <h2 class="model-card-title">Polaroid Camera</h2>
+                <p>A polaroid camera model used to represent visual evidence and documentation.</p>
+                <p><a class="btn btn-secondary" href="polaroid.html">View model</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="desk-feature-card">
+                    <div class="row align-items-center">
+                        <div class="col-md-5 text-center">
+                            <img src="assets/images/desk_image5.png"
+                                 class="img-fluid desk-feature-img"
+                                 alt="Full paranormal investigator desk scene">
+                        </div>
+    
+                        <div class="col-md-7">
+                            <p class="case-label">Complete Scene</p>
+                            <h2>Investigator's Desk</h2>
+                            <p>
+                                View the full investigation desk, bringing together the radio, audio recorder, polaroid camera, and case evidence into one scene.
+                            </p>
+                            <p>
+                                This model shows how the individual objects fit together within the theme.
+                            </p>
+                            <a class="btn btn-primary" href="desk.html">View Full Desk</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <br>
+
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Model Gallery</h2>
+    
+        <div class="gallery-wrapper">
+    
+            <button class="scroll-btn left">&#10094;</button>
+    
+            <div class="gallery-scroll" id="galleryScroll">
+                <img src="assets/images/recorder_image.png" class="gallery-thumb">
+                <img src="assets/images/recorder_image2.png" class="gallery-thumb">
+                <img src="assets/images/radio_image.png" class="gallery-thumb">
+                <img src="assets/images/radio_image2.png" class="gallery-thumb">
+                <img src="assets/images/polaroid_image.png" class="gallery-thumb">
+                <img src="assets/images/polaroid_image2.png" class="gallery-thumb">
+            </div>
+            <button class="scroll-btn right">&#10095;</button>
+    
+        </div>
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-img" id="lightboxImg">
+    
+        <button class="lightbox-btn prev">&#10094;</button>
+        <button class="lightbox-btn next">&#10095;</button>
+    </div>
+
+    <!-- Contact Modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark text-white">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="contactModalLabel">Project Information</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p>
+                        'Investigator's Desk' is a 3D web application created for the 3D Web Applications coursework.
+                    </p>
+                    <p>
+                        The project presents an investigator’s desk containing interactive 3D evidence objects, including an audio recorder, old radio, polaroid camera, and full desk scene.
+                    </p>
+                    <p>
+                        Created using HTML, CSS, Bootstrap, JavaScript, Three.js, and Blender.
+                    </p>
+                    <p>
+                        GitHub repository: <a href="#" target="_blank">Add GitHub link here</a>
+                    </p>
+                </div>
+
+                <div class="modal-footer">
+                    <a href="about.html" class="btn btn-primary">About Project</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container-fluid">
+            <div class="navbar-text float-left copyright">
+                <p><span class="align-baseline"></span>&copy 2026 3D Web Applications</p>
+            </div>
+            <div class="navbar-text float-right social">
+                <a href="#"><i class="fab fa-facebook-square fa-2x"></i></a>
+                <a href="#"><i class="fab fa-twitter fa-2x"></i></a>
+                <a href="#"><i class="fab fa-google-plus fa-2x"></i></a>
+                <a href="#"><i class="fab fa-github-square fa-2x"></i></a>
+            </div> 
+        </div>
+    </nav>
+
+</body>
+
+</html>

@@ -1,0 +1,126 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #0b0d10;
+    color: #f2eadc;
+}
+
+.container-fluid,
+.row,
+.col-sm-10 {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    overflow: visible;
+}
+
+.main.contents,
+.main_contents {
+    background-color: #0b0d10;
+}
+
+#threeContainer {
+    width: 100%;
+    height: 75vh;
+    display: block;
+    overflow: hidden;
+    border: 1px solid rgba(216, 199, 163, 0.25);
+    background-color: #050607;
+}
+
+#gui-container {
+    position: absolute;
+    top: 120px;
+    left: 10px;
+    z-index: 1000;
+}
+
+.card {
+    background-color: #17120f;
+    border: 1px solid rgba(216, 199, 163, 0.25);
+    border-radius: 0;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+}
+
+.card-header {
+    background-color: #241c17;
+    border-bottom: 1px solid rgba(216, 199, 163, 0.25);
+}
+
+.card-header h1 {
+    margin: 0;
+    padding: 10px;
+    color: #f2eadc;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.06rem;
+}
+
+.card-body {
+    background-color: #0b0d10;
+    color: #f2eadc;
+}
+
+/* 3D control buttons */
+#btn,
+#toggleWireframe,
+#rotate,
+#switchModel,
+#playAnimation {
+    background: #8b2f2f;
+    color: #f2eadc;
+    border: 1px solid rgba(216, 199, 163, 0.35);
+    padding: 12px 18px;
+    margin: 6px;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.06rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+#btn:hover,
+#toggleWireframe:hover,
+#rotate:hover,
+#switchModel:hover,
+#playAnimation:hover {
+    background: #7fffd4;
+    color: #0b0d10;
+    transform: translateY(-2px);
+}
+
+#btn:active,
+#toggleWireframe:active,
+#rotate:active,
+#switchModel:active,
+#playAnimation:active {
+    transform: translateY(0);
+}
+
+.card-body button {
+    display: inline-block;
+}
+
+@media (max-width: 576px) {
+    #threeContainer {
+        height: 60vh;
+    }
+
+    #gui-container {
+        top: 100px;
+        left: 5px;
+        transform: scale(0.85);
+        transform-origin: top left;
+    }
+
+    #btn,
+    #toggleWireframe,
+    #rotate,
+    #switchModel,
+    #playAnimation {
+        padding: 10px 12px;
+        font-size: 0.85rem;
+        margin: 4px;
+    }
+}
