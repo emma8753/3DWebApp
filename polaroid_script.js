@@ -63,10 +63,6 @@ function init() {
     spot.add(params.spot, 'helper').onChange(value => lights.spotHelper.visible = value);
     spot.add(params.spot, 'moving');
 
-    //const light = new THREE.DirectionalLight(0xffffff, 2);
-    //light.position.set(0, 10, 2);
-    //scene.add(light);
-
     const controls = new THREE.OrbitControls(camera, renderer.domElement);
 
     controls.target.set(1, 2, 0);
@@ -147,24 +143,6 @@ function init() {
         });
     }  
     
-
-    // loader.load(assetPath + 'assets/models/soda_can_opening.glb', function(gltf)
-    // {
-    //     const model = gltf.scene;
-    //     scene.add(model);
-
-    //     loadedModel = model;
-
-    //     mixer = new THREE.AnimationMixer(model);
-    //     const animations = gltf.animations;
-
-    //     animations.forEach(clip => {
-    //         const action = mixer.clipAction(clip);
-    //         actions.push(action);
-
-    //     });
-    // });
-
     loadModel('assets/models/Polaroid_Picture.glb');
 
     window.addEventListener('resize', onResize, false);

@@ -142,24 +142,6 @@ function init() {
             }
         });
     }  
-    
-
-    // loader.load(assetPath + 'assets/models/soda_can_opening.glb', function(gltf)
-    // {
-    //     const model = gltf.scene;
-    //     scene.add(model);
-
-    //     loadedModel = model;
-
-    //     mixer = new THREE.AnimationMixer(model);
-    //     const animations = gltf.animations;
-
-    //     animations.forEach(clip => {
-    //         const action = mixer.clipAction(clip);
-    //         actions.push(action);
-
-    //     });
-    // });
 
     loadModel('assets/models/Radio_Tune.glb');
 
